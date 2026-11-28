@@ -1,0 +1,26 @@
+name: Documentation improvement
+description: Suggest a correction or improvement to the educational documentation
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What should change?
+      description: Describe the documentation issue or improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Link reliable sources supporting the proposed change.
+    validations:
+      required: false
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Safety scope
+      options:
+        - label: This request does not ask for jammer construction, wiring, firmware, or transmission instructions.
+          required: true

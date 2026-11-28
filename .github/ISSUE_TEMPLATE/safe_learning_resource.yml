@@ -1,0 +1,26 @@
+name: Safe learning resource
+description: Recommend a receive-only or simulation-based learning resource
+title: "[Resource]: "
+labels: ["resource"]
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource link
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What does it teach?
+      description: Explain the educational value and whether it is receive-only or simulated.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Safety check
+      options:
+        - label: The resource does not provide operational instructions for intentional radio interference.
+          required: true

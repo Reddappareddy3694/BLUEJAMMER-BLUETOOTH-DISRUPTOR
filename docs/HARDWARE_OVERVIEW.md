@@ -1,5 +1,7 @@
 # Hardware Overview
 
+![Conceptual illustrations of ESP32 and nRF24L01 hardware families](../assets/hardware-concepts.svg)
+
 This document describes the roles of the hardware families mentioned in this repository. It is an educational overview, not a bill of materials or construction guide.
 
 ## ESP32 family microcontroller

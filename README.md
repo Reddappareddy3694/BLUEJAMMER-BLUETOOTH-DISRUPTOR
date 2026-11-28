@@ -1,5 +1,7 @@
 # BLUEJAMMER-BLUETOOTH-DISRUPTOR
 
+![2.4 GHz wireless systems educational banner](assets/project-banner.svg)
+
 > **Educational documentation only — not a construction or operating guide.**
 
 This repository discusses the ESP32, nRF24L01 family radio modules, and general concepts around the 2.4 GHz wireless environment. Its purpose is to support learning about embedded systems, RF fundamentals, wireless coexistence, and responsible security research.

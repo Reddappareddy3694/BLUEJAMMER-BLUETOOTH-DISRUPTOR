@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">2.4 GHz Wireless Systems — Educational Overview</title>
+  <desc id="desc">Abstract illustration of an embedded controller and radio module with wireless wave motifs. Educational, non-operational artwork.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b35"/>
+      <stop offset="1" stop-color="#172d4b"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d8b78"/>
+      <stop offset="1" stop-color="#145b5a"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#8bb4d5" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="520" rx="28" fill="url(#dots)"/>
+  <circle cx="1330" cy="255" r="210" fill="#244d71" opacity=".22"/>
+  <g fill="none" stroke="#7bc8e8" stroke-width="7" stroke-linecap="round" opacity=".7">
+    <path d="M1170 165a125 125 0 0 1 0 180"/>
+    <path d="M1215 120a190 190 0 0 1 0 270"/>
+    <path d="M1260 75a255 255 0 0 1 0 360"/>
+  </g>
+  <g transform="translate(900 165)">
+    <rect x="0" y="0" width="250" height="190" rx="18" fill="url(#board)" stroke="#83d7c8" stroke-width="5"/>
+    <rect x="72" y="45" width="106" height="100" rx="10" fill="#17243a" stroke="#b5d9d3" stroke-width="4"/>
+    <path d="M88 30v-18m28 18v-18m28 18v-18m28 18v-18M88 160v18m28-18v18m28-18v18m28-18v18M57 65H38m19 28H38m19 28H38m155-56h19m-19 28h19m-19 28h19" stroke="#d2e6e3" stroke-width="5" stroke-linecap="round"/>
+    <text x="125" y="101" fill="#e8f4f2" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">MCU</text>
+    <text x="125" y="220" fill="#cde7e5" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">CONTROLLER CONCEPT</text>
+  </g>
+  <g transform="translate(1260 205)">
+    <rect x="0" y="0" width="190" height="115" rx="15" fill="#263c5b" stroke="#9bb8dc" stroke-width="5"/>
+    <rect x="60" y="28" width="70" height="58" rx="8" fill="#111e34" stroke="#9bb8dc" stroke-width="3"/>
+    <path d="M20 0v-30m25 30v-30m100 30v-30m25 30v-30" stroke="#d8e8f6" stroke-width="5" stroke-linecap="round"/>
+    <text x="95" y="64" fill="#e8f4ff" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">RF</text>
+    <text x="95" y="148" fill="#cde0f3" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">RADIO CONCEPT</text>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#f2f6fc">
+    <text x="90" y="145" font-size="24" letter-spacing="5" fill="#8ed8d0">WIRELESS SYSTEMS • RF EDUCATION</text>
+    <text x="90" y="225" font-size="58" font-weight="700">2.4 GHz</text>
+    <text x="90" y="292" font-size="48" font-weight="700">TECHNOLOGY OVERVIEW</text>
+    <text x="94" y="365" font-size="24" fill="#c2d2e5">ESP32 • nRF24L01 • RF fundamentals • Responsible research</text>
+    <text x="94" y="430" font-size="18" fill="#91a9c5">EDUCATIONAL DOCUMENTATION — NON-TRANSMITTING VISUAL</text>
+  </g>
+</svg>

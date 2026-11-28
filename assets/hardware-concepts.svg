@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="t d">
+<title id="t">Embedded hardware concepts</title>
+<desc id="d">Non-operational conceptual illustrations of a generic microcontroller development board and a generic radio module, shown separately without wiring or pin details.</desc>
+<rect width="1400" height="560" rx="24" fill="#101b2e"/>
+<text x="70" y="78" fill="#f0f5ff" font-family="Arial,sans-serif" font-size="34" font-weight="700">HARDWARE FAMILIES — CONCEPTUAL VIEW</text>
+<g transform="translate(130 150)">
+  <rect width="440" height="270" rx="22" fill="#176b60" stroke="#8bd4c7" stroke-width="6"/>
+  <rect x="155" y="65" width="130" height="120" rx="12" fill="#18253a" stroke="#b4d8d2" stroke-width="5"/>
+  <text x="220" y="132" fill="#f1faf8" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">MCU</text>
+  <g fill="#d9e9e6"><rect x="45" y="35" width="44" height="28" rx="5"/><rect x="350" y="35" width="44" height="28" rx="5"/><rect x="45" y="205" width="44" height="28" rx="5"/><rect x="350" y="205" width="44" height="28" rx="5"/></g>
+  <g stroke="#c5e7df" stroke-width="5"><path d="M110 0v-25m45 25v-25m45 25v-25m45 25v-25m45 25v-25m45 25v-25M110 270v25m45-25v25m45-25v25m45-25v25m45-25v25m45-25v25"/></g>
+  <text x="220" y="330" fill="#d5e7e4" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">ESP32 FAMILY</text>
+  <text x="220" y="365" fill="#9fb7c9" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">Embedded controller concept</text>
+</g>
+<g transform="translate(820 175)">
+  <rect width="340" height="220" rx="20" fill="#294461" stroke="#a5c3df" stroke-width="6"/>
+  <rect x="105" y="55" width="130" height="110" rx="12" fill="#17243a" stroke="#a5c3df" stroke-width="5"/>
+  <text x="170" y="120" fill="#f0f6ff" font-family="Arial,sans-serif" font-size="25" text-anchor="middle">RF</text>
+  <g stroke="#d9e8f7" stroke-width="7" stroke-linecap="round"><path d="M45 0v-40m55 40v-40m140 40v-40m55 40v-40"/></g>
+  <text x="170" y="280" fill="#d5e7f5" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">nRF24L01 FAMILY</text>
+  <text x="170" y="315" fill="#9fb7c9" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">2.4 GHz transceiver concept</text>
+</g>
+<text x="700" y="510" fill="#f0c77a" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Illustrative artwork only — not photographs, a schematic, or a wiring reference.</text>
+</svg>

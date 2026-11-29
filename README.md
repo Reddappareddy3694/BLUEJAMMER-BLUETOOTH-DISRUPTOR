@@ -43,6 +43,10 @@ These visuals are conceptual illustrations for documentation. They are not photo
 
 *The hardware-family illustration is intentionally schematic and non-operational. It does not show connections, component placement, antenna configuration, or functional details.*
 
+### Submitted photo documentation
+
+A 12-page set of hardware photographs was reviewed for documentation suitability. The set includes circuit-board views, detached accessories, and close-up photographs. Detailed hardware photographs are not reproduced in this public gallery because they may expose construction-relevant board and antenna details. The conceptual illustrations above are used instead.
+
 ## Documentation
 
 | Document | Description |

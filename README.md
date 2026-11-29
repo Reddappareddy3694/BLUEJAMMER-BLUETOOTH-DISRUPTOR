@@ -11,6 +11,7 @@ This repository discusses the ESP32, nRF24L01 family radio modules, and general 
 ## Table of contents
 
 - [Project goals](#project-goals)
+- [Visual gallery](#visual-gallery)
 - [Documentation](#documentation)
 - [Technologies discussed](#technologies-discussed)
 - [Safe ways to learn](#safe-ways-to-learn)
@@ -27,6 +28,20 @@ This repository discusses the ESP32, nRF24L01 family radio modules, and general 
 - Present a non-operational conceptual architecture.
 - Encourage receive-only observation and software simulation for practical learning.
 - Highlight legal, safety, and responsible-research considerations.
+
+## Visual gallery
+
+These visuals are conceptual illustrations for documentation. They are not photographs of a working device, a verified component bill of materials, or a guide to assembly or operation.
+
+### Non-operational project concept
+
+![Abstract sealed enclosure concept with no functional details](assets/project-concept.svg)
+
+### Hardware families — conceptual view
+
+![Separate abstract illustrations representing a generic microcontroller board and radio module, without wiring or pin details](assets/hardware-concepts.svg)
+
+*The hardware-family illustration is intentionally schematic and non-operational. It does not show connections, component placement, antenna configuration, or functional details.*
 
 ## Documentation
 
@@ -63,7 +78,8 @@ These descriptions are educational context, not a validated parts list or a reco
 .
 ├── assets/
 │   ├── hardware-concepts.svg
-│   └── project-banner.svg
+│   ├── project-banner.svg
+│   └── project-concept.svg
 ├── docs/
 │   ├── ARCHITECTURE.md
 │   ├── GLOSSARY.md

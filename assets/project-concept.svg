@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img" aria-labelledby="title desc">
+<title id="title">Non-operational project concept</title>
+<desc id="desc">An abstract, sealed enclosure shown as a conceptual product form, with no controls, connectors, antennas, internal layout, or functional details.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b2e"/><stop offset="1" stop-color="#243c56"/></linearGradient>
+  <linearGradient id="case" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ba4b9"/><stop offset="1" stop-color="#425b73"/></linearGradient>
+</defs>
+<rect width="1400" height="620" rx="28" fill="url(#bg)"/>
+<text x="80" y="92" fill="#f2f6fb" font-family="Arial,sans-serif" font-size="38" font-weight="700">PROJECT FORM — CONCEPT ONLY</text>
+<g transform="translate(330 170)">
+  <path d="M120 70 560 0l260 100-445 90z" fill="#b8c9d6" opacity=".8"/>
+  <path d="M120 70 375 190v190L120 250z" fill="#526d84"/>
+  <path d="M375 190 820 100v190l-445 90z" fill="url(#case)" stroke="#c6d4df" stroke-width="5"/>
+  <path d="M120 250 375 380l445-90-255-120z" fill="#344b61" opacity=".95"/>
+  <path d="M445 205 690 155" stroke="#dce7ef" stroke-width="8" opacity=".5" stroke-linecap="round"/>
+  <circle cx="738" cy="134" r="8" fill="#dce7ef" opacity=".6"/>
+  <text x="500" y="455" fill="#f0c77a" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">NON-FUNCTIONAL ILLUSTRATION</text>
+</g>
+<text x="700" y="570" fill="#c5d4e2" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">No electronics, antenna, ports, controls, assembly, or operating details are depicted.</text>
+</svg>
